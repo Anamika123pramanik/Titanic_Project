@@ -1,10 +1,10 @@
-#Titanic Survival Prediction (Machine Learning Project)
+# Titanic Survival Prediction (Machine Learning Project)
 
 The Titanic Survival Prediction project is a machine learning-based web application that predicts whether a passenger survived the Titanic disaster based on their personal and travel information. The model is trained using the Random Forest Classifier and deployed using a Streamlit web app.
 
 ---
 
-#Features
+# Features
 - Predict passenger survival in real-time
 - Machine Learning model using Random Forest
 - Data preprocessing & feature engineering
@@ -33,12 +33,12 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-#Live Demo
+# Live Demo
 
  Deployment in progress...
 
  ---
 
-#Author
+# Author
 
 Anamika Pramanik
