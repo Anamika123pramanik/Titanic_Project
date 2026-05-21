@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Titanic Prediction</title>
+
+    <style>
+        body {
+            background: url("/static/bg.jpg") no-repeat center center/cover;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial;
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 30px;
+            border-radius: 15px;
+            width: 350px;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+
+        button {
+            padding: 10px;
+            width: 100%;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>Titanic Prediction</h1>
+
+    <form action="/predict" method="POST">
+
+        <input type="number" name="Pclass" placeholder="Pclass">
+
+        <input type="number" name="Sex" placeholder="Sex (0=Male,1=Female)">
+
+        <input type="number" name="Age" placeholder="Age">
+
+        <input type="number" name="SibSp" placeholder="SibSp">
+
+        <input type="number" name="Parch" placeholder="Parch">
+
+        <input type="number" name="Fare" placeholder="Fare">
+
+        <select name="Embarked">
+            <option value="C">C</option>
+            <option value="Q">Q</option>
+            <option value="S">S</option>
+        </select>
+
+        <button type="submit">Predict</button>
+
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+
+</div>
+
+</body>
+</html>
